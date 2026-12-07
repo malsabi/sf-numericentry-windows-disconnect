@@ -1,0 +1,4 @@
+2026-12-06T20:18:46.9709981Z FOCUS True state=Keyboard
+2026-12-06T20:18:46.9828323Z THROW System.InvalidOperationException: PlatformView cannot be null here
+   at Microsoft.Maui.Handlers.ViewHandler`2.get_PlatformView()
+2026-12-06T20:18:47.5927383Z END

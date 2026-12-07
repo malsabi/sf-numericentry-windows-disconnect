@@ -1,0 +1,4 @@
+2026-12-07T16:08:06.3657439Z FOCUS True state=Pointer
+2026-12-07T16:08:06.3812148Z THROW System.InvalidOperationException: PlatformView cannot be null here
+   at Microsoft.Maui.Handlers.ViewHandler`2.get_PlatformView()
+2026-12-07T16:08:06.9897177Z END
